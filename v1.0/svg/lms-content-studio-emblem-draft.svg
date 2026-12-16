@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600" role="img" aria-label="LMS Content Studio brand logo"><defs><linearGradient id="red" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F10F4C"/><stop offset=".52" stop-color="#D10444"/><stop offset="1" stop-color="#97052D"/></linearGradient><linearGradient id="pink" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F9ACB8"/><stop offset="1" stop-color="#E35372"/></linearGradient><linearGradient id="book" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F8677E"/><stop offset="1" stop-color="#BB174A"/></linearGradient></defs>
+<!-- orbital strokes and nodes -->
+<g fill="none" stroke-linecap="round">
+<path d="M 95,282 C 42,392 68,504 216,528 C 387,558 536,444 515,308 C 506,236 451,202 376,213" stroke="#E6A2B1" stroke-width="4"/>
+<path d="M 250,224 C 369,170 487,159 527,235 C 591,356 497,477 368,515 C 259,548 139,531 120,449" stroke="#D9617F" stroke-width="3.5"/>
+<path d="M 438,106 C 522,168 558,247 520,357 C 494,428 420,487 344,512" stroke="#D46A81" stroke-width="3"/>
+<path d="M 91,274 C 37,390 77,493 191,521" stroke="#EEACB9" stroke-width="2"/>
+<path d="M 271,249 C 347,195 444,182 486,221" stroke="#EFBDC7" stroke-width="4"/>
+</g>
+<g fill="#D95774"><circle cx="438" cy="106" r="7"/><circle cx="425" cy="176" r="8"/><circle cx="482" cy="267" r="7"/><circle cx="96" cy="268" r="7"/><circle cx="119" cy="448" r="5"/></g>
+<!-- open textbook upper left: outer shadow, page split and lines -->
+<g>
+<path d="M 23,152 L 93,105 L 144,148 L 199,91 L 228,170 L 91,232 Z" fill="#9E173D"/>
+<path d="M 31,139 L 96,115 L 143,158 L 167,80 L 213,153 L 146,187 L 94,211 Z" fill="url(#pink)"/>
+<path d="M 39,142 Q 83,112 126,169 L 142,188 Q 99,153 76,188 Z" fill="#F9B4BE"/>
+<path d="M 168,91 L 198,139 L 148,178 Q 151,120 168,91" fill="#E77B93"/>
+<path d="M 95,211 L 145,187 L 212,155 L 218,169 L 93,232 L 24,157 L 30,152 Z" fill="#B01647" opacity=".9"/>
+<g stroke="#D95774" stroke-width="4" stroke-linecap="round"><path d="M 64,150 Q 82,139 103,145"/><path d="M 71,162 Q 90,150 114,160"/><path d="M 77,175 Q 97,161 116,171"/><path d="M 164,118 l24,-13"/><path d="M 168,129 l24,-13"/><path d="M 168,140 l28,-12"/></g>
+</g>
+<!-- upper sweeping wing -->
+<path d="M 127,252 C 181,141 247,38 323,28 C 386,16 419,44 398,96 C 394,110 380,120 372,125 C 308,100 222,112 157,187 Z" fill="url(#red)"/>
+<path d="M 151,220 C 216,106 296,66 370,103 C 312,102 230,124 151,220 Z" fill="#A80633" opacity=".56"/>
+<!-- main giant central loop -->
+<path d="M 178,230 C 141,332 161,405 225,407 C 270,409 316,387 350,373 C 334,444 278,489 206,485 C 123,479 100,405 131,307 Z" fill="url(#red)"/>
+<path d="M 178,230 C 142,340 179,433 263,424 C 293,421 323,402 349,375 C 337,437 270,466 213,456 C 155,444 133,387 145,327 Z" fill="#A30335" opacity=".46"/>
+<!-- top of inward sharp swirl -->
+<path d="M 246,322 C 299,265 349,226 397,234 C 465,245 470,307 428,397 C 400,454 347,509 304,541 C 331,487 364,421 375,360 C 387,290 338,285 246,322 Z" fill="url(#red)"/>
+<path d="M 257,316 C 326,259 394,260 412,307 C 391,278 330,291 257,316 Z" fill="#840929" opacity=".47"/>
+<path d="M 309,538 C 381,444 414,348 398,294 C 433,347 384,469 309,538 Z" fill="#A00838" opacity=".45"/>
+<!-- lower right hardcover -->
+<g>
+<path d="M 402,406 L 484,384 L 580,420 L 591,446 L 500,577 L 382,547 L 384,531 Z" fill="#4D145F"/>
+<path d="M 382,514 L 472,390 L 578,409 L 496,554 Z" fill="url(#book)"/>
+<path d="M 382,514 L 496,554 L 578,409 L 581,430 L 497,569 L 383,535 Z" fill="#7E1B67"/>
+<path d="M 384,531 L 496,569 L 579,429 L 589,444 L 501,578 L 383,545 Z" fill="#421551"/>
+<g stroke="#F98BA0" stroke-width="6" opacity=".65" stroke-linecap="round"><path d="M 467,428 l69,14"/><path d="M 461,442 l65,14"/><path d="M 453,456 l65,14"/><path d="M 447,471 l55,13"/></g>
+</g>
+</svg>
